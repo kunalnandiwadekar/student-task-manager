@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+const API_URL = import.meta.env.VITE_API_URL;
+
 
 function App() {
   const [tasks, setTasks] = useState([]);
@@ -9,7 +11,7 @@ function App() {
 
   // Fetch task
   const fetchTasks = () => {
-    fetch("http://localhost:5000/api/tasks")
+    fetch(`${API_URL}/api/tasks`)
       .then((res) => res.json())
       .then((data) => setTasks(data))
       .catch((err) => console.error(err));
@@ -25,7 +27,7 @@ function App() {
 
     if (!title.trim()) return;
 
-    fetch("http://localhost:5000/api/tasks", {
+    fetch(`${API_URL}/api/tasks`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -35,14 +37,14 @@ function App() {
       .then(() => {
         setTitle("");
         setPriority("low");
-        fetchTasks(); // refresh list
+        fetchTasks();
       })
       .catch((err) => console.error(err));
   };
 
   // Toggle task complete / incomplete
   const toggleComplete = (task) => {
-    fetch(`http://localhost:5000/api/tasks/${task._id}`, {
+    fetch(`${API_URL}/api/tasks/${task._id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
@@ -53,7 +55,7 @@ function App() {
 
   // Delete task
   const deleteTask = (id) => {
-    fetch(`http://localhost:5000/api/tasks/${id}`, {
+    fetch(`${API_URL}/api/tasks/${id}`, {
       method: "DELETE",
     }).then(() => fetchTasks());
   };
