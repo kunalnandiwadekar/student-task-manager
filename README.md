@@ -1,25 +1,44 @@
 # Student Task Manager
 
-A full-stack task management web application built as part of a Full Stack Developer internship task.  
-It demonstrates complete CRUD functionality with MongoDB persistence and a React frontend.
+It demonstrates complete CRUD functionality with MongoDB and a React frontend, fully deployed to production.
+
+---
+
+## 🌐 Live Project Links
+
+- **Frontend (Live App):**  
+  https://student-task-manager-alpha.vercel.app/
+
+- **Backend (API):**  
+  https://student-task-manager-backend-h7v8.onrender.com/
+
+- **GitHub Repository:**  
+  👉 https://github.com/kunalnandiwadekar/student-task-manager
+
+---
 
 ## 📋 Table of Contents
 - [Features](#-features)
 - [Tech Stack](#-tech-stack)
 - [Project Structure](#-project-structure)
-- [Setup Instructions](#%EF%B8%8F-setup-instructions)
+- [Setup Instructions](#-setup-instructions)
 - [Environment Variables](#-environment-variables)
 - [Running the Application](#-running-the-application)
+- [Deployment](#-deployment)
 - [Author](#-author)
+
+---
 
 ## 🚀 Features
 
 - **Task Management**: Add, view, update, and delete tasks
 - **Priority Levels**: Categorize tasks as Low, Medium, or High priority
 - **Task Status**: Mark tasks as completed or pending
-- **Filtering**: Filter tasks by status (All/Pending/Completed)
-- **Responsive Design**: Works on desktop and mobile devices
-- **Real-time Updates**: Changes are reflected immediately
+- **Filtering**: Filter tasks by status (All / Pending / Completed)
+- **Real-time Updates**: UI updates instantly after every action
+- **Clean & Responsive UI**
+
+---
 
 ## 🛠 Tech Stack
 
@@ -35,98 +54,91 @@ It demonstrates complete CRUD functionality with MongoDB persistence and a React
 - Mongoose
 
 ---
-
 ## 📁 Project Structure
 
-```
+```text
 student-task-manager/
 ├── backend/
-│   ├── data/
-│   │   └── tasks.js
-│   ├── models/
-│   │   └── Task.js
-│   ├── routes/
-│   │   └── tasks.js
-│   ├── .env
-│   ├── .gitignore
-│   └── server.js
+│ ├── models/
+│ │ └── Task.js
+│ ├── routes/
+│ │ └── tasks.js
+│ ├── .env
+│ └── server.js
 ├── frontend/
-│   ├── node_modules/
-│   ├── public/
-│   │   └── vite.svg
-│   └── src/
-│       ├── assets/
-│       ├── App.css
-│       ├── App.jsx
-│       ├── index.css
-│       └── main.jsx
+│ ├── public/
+│ └── src/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
 ├── .gitignore
-├── eslint.config.js
-├── index.html
-├── package.json
-├── package-lock.json
 ├── README.md
+└── package.json
 ```
+
+---
 
 ## ⚙️ Setup Instructions
 
 ### Prerequisites
-- Node.js (v14 or higher)
-- npm (v6 or higher)
-- MongoDB Atlas account or local MongoDB instance
+- Node.js (v18+ recommended)
+- npm
+- MongoDB Atlas account
+
+---
 
 ### 1️⃣ Backend Setup
 
-1. Navigate to the backend directory:
    ```bash
    cd backend
+   npm install
+   ```
+   Create a `.env` file in the backend directory:
+   ```env
+   MONGO_URI=your_mongodb_connection_string
+   PORT=5000
    ```
 
-2. Install dependencies:
+3. **Frontend Setup**
    ```bash
+   cd ../frontend
    npm install
    ```
 
-3. Set up environment variables (see [Environment Variables](#-environment-variables))
+### Running Locally
 
-4. Start the backend server:
+1. Start the backend server:
    ```bash
+   cd backend
    node server.js
    ```
 
-### 2️⃣ Frontend Setup
-
-1. Navigate to the frontend directory:
+2. In a new terminal, start the frontend:
    ```bash
    cd frontend
-   ```
-
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-
-3. Start the development server:
-   ```bash
    npm run dev
-   ```
 
-## 🔑 Environment Variables
+---
 
-Create a `.env` file in the `backend` directory with the following variables:
+🚀 Running the Application
+Frontend (Local): http://localhost:5173
+Backend API (Local): http://localhost:5000
 
-```env
-MONGO_URI=your_mongodb_connection_string
-PORT=5000
-NODE_ENV=development
-```
+---
 
-## 🚀 Running the Application
+☁️ Deployment
+Frontend deployed on Vercel
+Backend deployed on Render
+Database hosted on MongoDB Atlas
+All deployments are connected via environment variables and GitHub CI integration.
 
-- **Frontend**: http://localhost:5173
-- **Backend API**: http://localhost:5000
+---
 
-## 👤 Author
-**Kunal Nandiwadekar**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+👤 Author
+Kunal Nandiwadekar
+
+GitHub: https://github.com/kunalnandiwadekar
+LinkedIn: https://www.linkedin.com/in/kunal-nandiwadekar
+
+
+
