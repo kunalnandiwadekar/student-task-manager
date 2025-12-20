@@ -131,7 +131,8 @@ student-task-manager/
 - Frontend deployed on Vercel
 - Backend deployed on Render
 - Database hosted on MongoDB Atlas
-   All deployments are connected via environment variables and GitHub CI integration.
+
+All deployments are connected via environment variables and GitHub CI integration.
 
 ---
 
@@ -139,8 +140,8 @@ student-task-manager/
 
 **Kunal Nandiwadekar**
 
--GitHub: https://github.com/kunalnandiwadekar
--LinkedIn: https://www.linkedin.com/in/kunal-nandiwadekar
+- GitHub: https://github.com/kunalnandiwadekar
+- LinkedIn: https://www.linkedin.com/in/kunal-nandiwadekar
 
 
 
