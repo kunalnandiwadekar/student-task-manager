@@ -121,24 +121,26 @@ student-task-manager/
 ---
 
 🚀 Running the Application
-Frontend (Local): http://localhost:5173
-Backend API (Local): http://localhost:5000
+- Frontend (Local): http://localhost:5173
+- Backend API (Local): http://localhost:5000
 
 ---
 
 ☁️ Deployment
-Frontend deployed on Vercel
-Backend deployed on Render
-Database hosted on MongoDB Atlas
-All deployments are connected via environment variables and GitHub CI integration.
+
+- Frontend deployed on Vercel
+- Backend deployed on Render
+- Database hosted on MongoDB Atlas
+   All deployments are connected via environment variables and GitHub CI integration.
 
 ---
 
 👤 Author
-Kunal Nandiwadekar
 
-GitHub: https://github.com/kunalnandiwadekar
-LinkedIn: https://www.linkedin.com/in/kunal-nandiwadekar
+**Kunal Nandiwadekar**
+
+-GitHub: https://github.com/kunalnandiwadekar
+-LinkedIn: https://www.linkedin.com/in/kunal-nandiwadekar
 
 
 
