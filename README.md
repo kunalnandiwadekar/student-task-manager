@@ -7,13 +7,13 @@ It demonstrates complete CRUD functionality with MongoDB and a React frontend, f
 ## 🌐 Live Project Links
 
 - **Frontend (Live App):**  
-  https://student-task-manager-alpha.vercel.app/
+https://student-task-manager-alpha.vercel.app/
 
 - **Backend (API):**  
-  https://student-task-manager-backend-h7v8.onrender.com/
+https://student-task-manager-backend-h7v8.onrender.com/
 
 - **GitHub Repository:**  
-  👉 https://github.com/kunalnandiwadekar/student-task-manager
+https://github.com/kunalnandiwadekar/student-task-manager
 
 ---
 
